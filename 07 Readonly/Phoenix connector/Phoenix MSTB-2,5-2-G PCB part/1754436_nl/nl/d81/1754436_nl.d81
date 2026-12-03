@@ -1,0 +1,178 @@
+00        81L                                                 1122PPPPI90 000001
+01Bill of quantities                      19.11.20                        000002
+02Phoenix Contact technische beschrijvingen GAEB90                        000003
+03Phoenix Contact GmbH & Co KG                                            000004
+08EUR   euro                                                              000005
+25MSTB 2,5/ 2-G                                                           000006
+26   Printplaat-basiselementen, nominale doorsnede: 2,5                   000007
+26   mm², kleur: groen, nominale stroom: 12 A, nominale                   000008
+26   spanning (III/2): 320 V, contactoppervlak: tin,                      000009
+26   soort contact: stift, Aantal potentialen: 2,                         000010
+26   Aantal rijen: 1, Aantal polen per rij: 2, aantal                     000011
+26   aansluitingen: 2, artikelfamilie: MSTB 2,5/..-G,                     000012
+26   rastermaat: 5 mm, montage: golfsolderen,                             000013
+26   pin-lay-out: lineaire pinning, stiftlengte [P]:                      000014
+26   3,5 mm, Stecksystem: CLASSIC COMBICON,                               000015
+26   Vergrendeling: zonder, verpakkingsmethode: verpakt                   000016
+26   in karton                                                            000017
+26                                                                        000018
+26   Artikeleigenschappen:                                                000019
+26   verkorte naam:              Doorvoerbasiselementen                   000020
+26   steeksysteem:                     CLASSIC COMBICON                   000021
+26   soort contact:                               stift                   000022
+26   artikelfamilie:                      MSTB 2,5/..-G                   000023
+26   rastermaat:                                   5 mm                   000024
+26   aantal polen:                                    2                   000025
+26   montagetechniek:                      golfsolderen                   000026
+26   pinlay-out:                       lineaire pinning                   000027
+26   voor montage zonder gereedschap:            zonder                   000028
+26   aantal etages:                                   1                   000029
+26   aantal aansluitingen:                            2                   000030
+26   Aaantal potentialen:                             2                   000031
+26   Uitlijning poolbeeld:                    standaard                   000032
+26                                                                        000033
+26   Elektrische specificaties:                                           000034
+26   nominale stroom:                              12 A                   000035
+26   nominale spanning:                           320 V                   000036
+26   nominale spanning (III/3):                   320 V                   000037
+26   nominale spanning (III/2):                   320 V                   000038
+26   nominale spanning (II/2):                    630 V                   000039
+26   teststootspanning (III/3):                    4 kV                   000040
+26   teststootspanning (III/2):                    4 kV                   000041
+26   teststootspanning (II/2):                     4 kV                   000042
+26                                                                        000043
+26   Materiaal - contakt:                                                 000044
+26   Opmerking:                                                           000045
+26          WEEE/RoHS-conform, whisker-vrij volgens IEC                   000046
+26                            60068-2-82/JEDEC JESD 201                   000047
+26   materiaal contact:                     Cu-legering                   000048
+26   Oppervlakte-toestand:           galvanisch vertind                   000049
+26   metalen oppervlak contactbereik (coating):                           000050
+26                                    tin (3 - 5 µm Sn)                   000051
+26   metalen oppervlak contactbereik (tussenlaag):                        000052
+26                              nikkel (1,3 - 3 µm Ni),                   000053
+26   metalen oppervlak soldeerbereik (coating):                           000054
+26                                    tin (3 - 5 µm Sn)                   000055
+26   metalen oppervlak soldeerbereik (tussenlaag):                        000056
+26                               nikkel (1,3 - 3 µm Ni)                   000057
+26                                                                        000058
+26   Materiaal - behuizing:                                               000059
+26   kleur behuizing:                      groen (6021)                   000060
+26   isolatiemateriaal:                              PA                   000061
+26   isolatiemateriaalgroep:                          I                   000062
+26   CTI volgens IEC 60112:                         600                   000063
+26   brandbaarheidsklasse volgens UL 94:             V0                   000064
+26   Gloeidraad-ontvlambaarheidsnummer GWFI volgens                       000065
+26   EN 60695-2-12:                                                       000066
+26                                                  850                   000067
+26   Gloeidraad-ontvlambaarheidstemperatuur GWIT                          000068
+26   volgens EN 60695-2-13:                                               000069
+26                                                  775                   000070
+26   Temperatuur van de kogeldruktest volgens                             000071
+26   EN 60695-10-2:                                                       000072
+26                                               125 °C                   000073
+26                                                                        000074
+26   Maten en afmetingen met betrekking tot het                           000075
+26   product:                                                             000076
+26   Maatschets:                         85220_2000_int                   000077
+26   tekst onder afbeelding:                                              000078
+26       Schematische Abbildung - weitere Details siehe                   000079
+26          Produktfamilienzeichnung im Download Center                   000080
+26   lengte [ l ]:                                12 mm                   000081
+26   breedte [ w ]:                               10 mm                   000082
+26   Hoogte [ h ]:                              12,1 mm                   000083
+26   rastermaat:                                   5 mm                   000084
+26   bouwhoogte (hoogte zonder soldeerpin):      8,6 mm                   000085
+26   stiftlengte [P]:                            3,5 mm                   000086
+26   Stiftafmetingen:                          1 x 1 mm                   000087
+26                                                                        000088
+26   Maten en afmetingen voor printplaatdesign:                           000089
+26   printgatdiameter:                           1,4 mm                   000090
+26                                                                        000091
+26   verpakkingsinformatie:                                               000092
+26   verpakkingsmethode:              verpakt in karton                   000093
+26   verpakkingseenheid:                            250                   000094
+26   benaming verpakkingseenheden:                stuks                   000095
+26                                                                        000096
+26   Algemene productinformatie:                                          000097
+26   soort opmerking:      aanwijzing voor de bediening                   000098
+26   Opmerking:                                                           000099
+26       COMBICON-connectoren zijn volgens DIN EN 61984                   000100
+26        connectoren zonder schakelvermogen (COC). Bij                   000101
+26    gebruik volgens de voorschriften mogen zij alleen                   000102
+26       spanningsloos of onbelast worden ingestoken of                   000103
+26                                          losgenomen.                   000104
+26                                                                        000105
+26   verwerkingsvoorschriften:                                            000106
+26                                                                        000107
+26   Omgevingsomstandigheden:                                             000108
+26   Omgevingstemperatuur (opslag/transport):                             000109
+26                                       -40 °C - 70 °C                   000110
+26   omgevingstemperatuur (montage):     -5 °C - 100 °C                   000111
+26   omgevingstemperatuur (bedrijf):                                      000112
+26   -40 °C - 100 °C (afhankelijk van de deratingcurve)                   000113
+26                                                                        000114
+26   lucht- en kruipwegen:                                                000115
+26   lucht- en kruipwegen:                                                000116
+26                  DIN EN 60664-1 (VDE 0110-1):2008-01                   000117
+26   testspecificatie:                                                    000118
+26                  DIN EN 60664-1 (VDE 0110-1):2008-01                   000119
+26   minimale waarde van de luchtweg - (heterogeen veld                   000120
+26   (III/3):                                                             000121
+26                                                 3 mm                   000122
+26   minimale waarde van de luchtweg - (heterogeen veld                   000123
+26   (III/2):                                                             000124
+26                                                 3 mm                   000125
+26   minimale waarde van de luchtweg - (heterogeen veld                   000126
+26   (II/2):                                                              000127
+26                                                 3 mm                   000128
+26   minimale waarde van de kruipweg (III/3):      4 mm                   000129
+26   minimale waarde van de kruipweg (III/2):      3 mm                   000130
+26   minimale waarde van de kruipweg (II/2):     3,2 mm                   000131
+26                                                                        000132
+26   Mechanische tests (A):                                               000133
+26                                                                        000134
+26   levensduurtests (B):                                                 000135
+26                                                                        000136
+26   Thermische tests (C):                                                000137
+26                                                                        000138
+26   Klimaattests (D):                                                    000139
+26                                                                        000140
+26   milieu- en levensduurtests (E):                                      000141
+26                                                                        000142
+26   Trillingstest:                                                       000143
+26                                                                        000144
+26   Normen en bepalingen:                                                000145
+26   aansluiting overeenkomstig norm:            EN-VDE                   000146
+26   aansluiting overeenkomstig norm:               CSA                   000147
+26   brandbaarheidsklasse volgens UL 94:             V0                   000148
+26                                                                        000149
+26   Environmental Product Compliance:                                    000150
+26   China RoHS:                                                          000151
+26      Periode voor reglementair gebruik: onbegrensd =                   000152
+26                                               EFUP-e                   000153
+26   China RoHS:                                                          000154
+26          Gevaarlijke stoffen boven de drempelwaarden                   000155
+26   nominale spanning UN:                        300 V                   000156
+26   nominale stroom IN:                           10 A                   000157
+26   mm²/AWG/kcmil:                                                       000158
+26   nominale spanning UN:                        300 V                   000159
+26   nominale stroom IN:                           10 A                   000160
+26   mm²/AWG/kcmil:                                                       000161
+26   nominale spanning UN:                        250 V                   000162
+26   nominale stroom IN:                           12 A                   000163
+26   mm²/AWG/kcmil:                                                       000164
+26   nominale spanning UN:                        300 V                   000165
+26   nominale stroom IN:                           15 A                   000166
+26   mm²/AWG/kcmil:                                                       000167
+26   nominale spanning UN:                        300 V                   000168
+26   nominale stroom IN:                           10 A                   000169
+26   mm²/AWG/kcmil:                                                       000170
+26   nominale spanning UN:                        250 V                   000171
+26   nominale stroom IN:                           12 A                   000172
+26   mm²/AWG/kcmil:                                                       000173
+26                                                                        000174
+26   Merk:                              Phoenix Contact                   000175
+26   Type:                                MSTB 2,5/ 2-G                   000176
+26   artikelnr.:                                1754436                   000177
+99                                                                   00001000178

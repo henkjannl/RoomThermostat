@@ -1,0 +1,181 @@
+Benaming:
+MSTB 2,5/ 2-G
+
+Korte beschrijving:
+Doorvoerbasiselementen
+
+Lange tekst:
+Printplaat-basiselementen, nominale doorsnede: 2,5
+mm², kleur: groen, nominale stroom: 12 A, nominale
+spanning (III/2): 320 V, contactoppervlak: tin,
+soort contact: stift, Aantal potentialen: 2,
+Aantal rijen: 1, Aantal polen per rij: 2, aantal
+aansluitingen: 2, artikelfamilie: MSTB 2,5/..-G,
+rastermaat: 5 mm, montage: golfsolderen,
+pin-lay-out: lineaire pinning, stiftlengte [P]:
+3,5 mm, Stecksystem: CLASSIC COMBICON,
+Vergrendeling: zonder, verpakkingsmethode: verpakt
+in karton
+
+Technische gegevens:
+
+Artikeleigenschappen:                             
+verkorte naam:              Doorvoerbasiselementen
+steeksysteem:                     CLASSIC COMBICON
+soort contact:                               stift
+artikelfamilie:                      MSTB 2,5/..-G
+rastermaat:                                   5 mm
+aantal polen:                                    2
+montagetechniek:                      golfsolderen
+pinlay-out:                       lineaire pinning
+voor montage zonder gereedschap:            zonder
+aantal etages:                                   1
+aantal aansluitingen:                            2
+Aaantal potentialen:                             2
+Uitlijning poolbeeld:                    standaard
+
+Elektrische specificaties:                        
+nominale stroom:                              12 A
+nominale spanning:                           320 V
+nominale spanning (III/3):                   320 V
+nominale spanning (III/2):                   320 V
+nominale spanning (II/2):                    630 V
+teststootspanning (III/3):                    4 kV
+teststootspanning (III/2):                    4 kV
+teststootspanning (II/2):                     4 kV
+
+Materiaal - contakt:                              
+Opmerking:
+       WEEE/RoHS-conform, whisker-vrij volgens IEC
+                         60068-2-82/JEDEC JESD 201
+materiaal contact:                     Cu-legering
+Oppervlakte-toestand:           galvanisch vertind
+metalen oppervlak contactbereik (coating):
+                                 tin (3 - 5 µm Sn)
+metalen oppervlak contactbereik (tussenlaag):
+                           nikkel (1,3 - 3 µm Ni),
+metalen oppervlak soldeerbereik (coating):
+                                 tin (3 - 5 µm Sn)
+metalen oppervlak soldeerbereik (tussenlaag):
+                            nikkel (1,3 - 3 µm Ni)
+
+Materiaal - behuizing:                            
+kleur behuizing:                      groen (6021)
+isolatiemateriaal:                              PA
+isolatiemateriaalgroep:                          I
+CTI volgens IEC 60112:                         600
+brandbaarheidsklasse volgens UL 94:             V0
+Gloeidraad-ontvlambaarheidsnummer GWFI volgens
+EN 60695-2-12:
+                                               850
+Gloeidraad-ontvlambaarheidstemperatuur GWIT
+volgens EN 60695-2-13:
+                                               775
+Temperatuur van de kogeldruktest volgens
+EN 60695-10-2:
+                                            125 °C
+
+Maten en afmetingen met betrekking tot het
+product:
+Maatschets:                         85220_2000_int
+tekst onder afbeelding:
+    Schematische Abbildung - weitere Details siehe
+       Produktfamilienzeichnung im Download Center
+lengte [ l ]:                                12 mm
+breedte [ w ]:                               10 mm
+Hoogte [ h ]:                              12,1 mm
+rastermaat:                                   5 mm
+bouwhoogte (hoogte zonder soldeerpin):      8,6 mm
+stiftlengte [P]:                            3,5 mm
+Stiftafmetingen:                          1 x 1 mm
+
+Maten en afmetingen voor printplaatdesign:        
+printgatdiameter:                           1,4 mm
+
+verpakkingsinformatie:                            
+verpakkingsmethode:              verpakt in karton
+verpakkingseenheid:                            250
+benaming verpakkingseenheden:                stuks
+
+Algemene productinformatie:                       
+soort opmerking:      aanwijzing voor de bediening
+Opmerking:
+    COMBICON-connectoren zijn volgens DIN EN 61984
+     connectoren zonder schakelvermogen (COC). Bij
+ gebruik volgens de voorschriften mogen zij alleen
+    spanningsloos of onbelast worden ingestoken of
+                                       losgenomen.
+
+verwerkingsvoorschriften:                         
+
+Omgevingsomstandigheden:                          
+Omgevingstemperatuur (opslag/transport):
+                                    -40 °C - 70 °C
+omgevingstemperatuur (montage):     -5 °C - 100 °C
+omgevingstemperatuur (bedrijf):
+-40 °C - 100 °C (afhankelijk van de deratingcurve)
+
+lucht- en kruipwegen:                             
+lucht- en kruipwegen:
+               DIN EN 60664-1 (VDE 0110-1):2008-01
+testspecificatie:
+               DIN EN 60664-1 (VDE 0110-1):2008-01
+minimale waarde van de luchtweg - (heterogeen veld
+(III/3):
+                                              3 mm
+minimale waarde van de luchtweg - (heterogeen veld
+(III/2):
+                                              3 mm
+minimale waarde van de luchtweg - (heterogeen veld
+(II/2):
+                                              3 mm
+minimale waarde van de kruipweg (III/3):      4 mm
+minimale waarde van de kruipweg (III/2):      3 mm
+minimale waarde van de kruipweg (II/2):     3,2 mm
+
+Mechanische tests (A):                            
+
+levensduurtests (B):                              
+
+Thermische tests (C):                             
+
+Klimaattests (D):                                 
+
+milieu- en levensduurtests (E):                   
+
+Trillingstest:                                    
+
+Normen en bepalingen:                             
+aansluiting overeenkomstig norm:            EN-VDE
+aansluiting overeenkomstig norm:               CSA
+brandbaarheidsklasse volgens UL 94:             V0
+
+Environmental Product Compliance:                 
+China RoHS:
+   Periode voor reglementair gebruik: onbegrensd =
+                                            EFUP-e
+China RoHS:
+       Gevaarlijke stoffen boven de drempelwaarden
+nominale spanning UN:                        300 V
+nominale stroom IN:                           10 A
+mm²/AWG/kcmil:                                    
+nominale spanning UN:                        300 V
+nominale stroom IN:                           10 A
+mm²/AWG/kcmil:                                    
+nominale spanning UN:                        250 V
+nominale stroom IN:                           12 A
+mm²/AWG/kcmil:                                    
+nominale spanning UN:                        300 V
+nominale stroom IN:                           15 A
+mm²/AWG/kcmil:                                    
+nominale spanning UN:                        300 V
+nominale stroom IN:                           10 A
+mm²/AWG/kcmil:                                    
+nominale spanning UN:                        250 V
+nominale stroom IN:                           12 A
+mm²/AWG/kcmil:                                    
+
+Bestelling:
+Merk:                              Phoenix Contact
+Type:                                MSTB 2,5/ 2-G
+artikelnr.:                                1754436
